@@ -2,7 +2,7 @@ min_stars: 5
 
 categories:
   - id: laravel
-    title: 'Laravel Packages'
+    title: 'Laravel (PHP) Packages'
     items:
       - repo: kirchDev/laravel-pbac
         emoji: '🛡️'
@@ -11,20 +11,23 @@ categories:
       - repo: kirchDev/laravel-notification-delivery
         emoji: '🔔'
 
-  - id: laravel-ports
-    title: 'Laravel for Go & Rust'
-    intro: 'Ports of the Laravel packages above, on the same database schema.'
+  - id: laravel-go
+    title: 'Laravel Go Packages'
     items:
       - repo: kirchDev/laravel-go-pbac
         emoji: '🛡️'
-      - repo: kirchDev/laravel-rust-pbac
-        emoji: '🛡️'
       - repo: kirchDev/laravel-go-device-sessions
-        emoji: '📱'
-      - repo: kirchDev/laravel-rust-device-sessions
         emoji: '📱'
       - repo: kirchDev/laravel-go-notification-delivery
         emoji: '🔔'
+
+  - id: laravel-rust
+    title: 'Laravel Rust Packages'
+    items:
+      - repo: kirchDev/laravel-rust-pbac
+        emoji: '🛡️'
+      - repo: kirchDev/laravel-rust-device-sessions
+        emoji: '📱'
       - repo: kirchDev/laravel-rust-notification-delivery
         emoji: '🔔'
 
