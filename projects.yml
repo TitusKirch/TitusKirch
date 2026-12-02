@@ -10,6 +10,8 @@ categories:
         emoji: '📱'
       - repo: kirchDev/laravel-notification-delivery
         emoji: '🔔'
+      - repo: kirchDev/pinia-colada-plugin-laravel-echo
+        emoji: '📡'
 
   - id: laravel-go
     title: 'Laravel Go Packages'
@@ -31,15 +33,13 @@ categories:
       - repo: kirchDev/laravel-rust-notification-delivery
         emoji: '🔔'
 
-  - id: frontend
-    title: 'Frontend Packages'
+  - id: duxt
+    title: 'duxt'
     items:
       - repo: kirchDev/duxt
         emoji: '📚'
-      - repo: kirchDev/pinia-colada-plugin-laravel-echo
-        emoji: '📡'
-      - repo: kirchDev/vite-plugin-iconify-bundle
-        emoji: '⚡'
+      - repo: kirchDev/duxt-starter
+        emoji: '📘'
 
   - id: tools
     title: 'Tools'
@@ -48,8 +48,6 @@ categories:
         emoji: '🧩'
       - repo: TitusKirch/scaffold
         emoji: '🏗️'
-      - repo: kirchDev/duxt-starter
-        emoji: '📘'
       - repo: TitusKirch/forgemap
         emoji: '🗺️'
       - repo: TitusKirch/envprism
@@ -61,6 +59,8 @@ categories:
         emoji: '🥾'
       - repo: kirchDev/gitignore-sync
         emoji: '🙈'
+      - repo: kirchDev/vite-plugin-iconify-bundle
+        emoji: '⚡'
 
   - id: iac
     title: 'Infrastructure as Code'
