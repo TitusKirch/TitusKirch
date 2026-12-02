@@ -8,9 +8,21 @@ categories:
         emoji: '📚'
       - repo: kirchDev/laravel-pbac
         emoji: '🛡️'
+      - repo: kirchDev/laravel-go-pbac
+        emoji: '🛡️'
+      - repo: kirchDev/laravel-rust-pbac
+        emoji: '🛡️'
       - repo: kirchDev/laravel-device-sessions
         emoji: '📱'
+      - repo: kirchDev/laravel-go-device-sessions
+        emoji: '📱'
+      - repo: kirchDev/laravel-rust-device-sessions
+        emoji: '📱'
       - repo: kirchDev/laravel-notification-delivery
+        emoji: '🔔'
+      - repo: kirchDev/laravel-go-notification-delivery
+        emoji: '🔔'
+      - repo: kirchDev/laravel-rust-notification-delivery
         emoji: '🔔'
       - repo: kirchDev/pinia-colada-plugin-laravel-echo
         emoji: '📡'
@@ -24,6 +36,8 @@ categories:
         emoji: '🧩'
       - repo: TitusKirch/scaffold
         emoji: '🏗️'
+      - repo: kirchDev/duxt-starter
+        emoji: '📘'
       - repo: TitusKirch/forgemap
         emoji: '🗺️'
       - repo: TitusKirch/envprism

@@ -23,8 +23,14 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 
 - 📚 **[duxt](https://github.com/kirchDev/duxt)** - duxt is a Nuxt layer: extend it and your docs/ folder becomes a site, with theme, search, API reference and llms.txt included. Point it at other repositories, or at tags of the same one, and each becomes a version.
 - 🛡️ **[laravel-pbac](https://github.com/kirchDev/laravel-pbac)** - Policy-based access control for Laravel: roles, permissions, organisation-scoped authorization, Gate integration, and a decision cache.
+- 🛡️ **[laravel-go-pbac](https://github.com/kirchDev/laravel-go-pbac)** - Policy-based access control for Laravel Go: roles, permissions, organisation-scoped authorization and decision traces.
+- 🛡️ **[laravel-rust-pbac](https://github.com/kirchDev/laravel-rust-pbac)** - Policy-based access control for laravel-rust: roles, permissions, organisation-scoped authorization and decision traces.
 - 📱 **[laravel-device-sessions](https://github.com/kirchDev/laravel-device-sessions)** - Device-bound login sessions for Laravel: per-device remember-me tokens, a "where am I signed in" device list, and revoke/rename — privacy-respecting and Fortify-agnostic.
+- 📱 **[laravel-go-device-sessions](https://github.com/kirchDev/laravel-go-device-sessions)** - Device-bound login sessions for Laravel Go: per-device remember-me tokens, a "where am I signed in" device list, and revoke/rename.
+- 📱 **[laravel-rust-device-sessions](https://github.com/kirchDev/laravel-rust-device-sessions)** - Device-bound login sessions for laravel-rust: per-device remember-me tokens, a "where am I signed in" device list, and revoke/rename.
 - 🔔 **[laravel-notification-delivery](https://github.com/kirchDev/laravel-notification-delivery)** - The layer Laravel's notifications leave out: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before via() runs.
+- 🔔 **[laravel-go-notification-delivery](https://github.com/kirchDev/laravel-go-notification-delivery)** - Notification delivery for Laravel Go: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before any channel runs.
+- 🔔 **[laravel-rust-notification-delivery](https://github.com/kirchDev/laravel-rust-notification-delivery)** - Notification delivery for laravel-rust: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before any channel runs.
 - 📡 **[pinia-colada-plugin-laravel-echo](https://github.com/kirchDev/pinia-colada-plugin-laravel-echo)** - Pinia Colada plugin that keeps a query's cache current from Laravel Echo events — and invalidates it when the websocket drops and comes back.
 - ⚡ **[vite-plugin-iconify-bundle](https://github.com/kirchDev/vite-plugin-iconify-bundle)** - Vite plugin that bundles only the Iconify icons your source actually uses — no runtime API calls, no whole collections.
 
@@ -32,6 +38,7 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 
 - 🧩 **[skills](https://github.com/TitusKirch/skills)** - Agent skills by Titus Kirch — installable via skills.sh in Claude Code, Codex, Cursor, OpenCode and friends.
 - 🏗️ **[scaffold](https://github.com/TitusKirch/scaffold)** - Language-agnostic baseline template for new kirchDev repositories.
+- 📘 **[duxt-starter](https://github.com/kirchDev/duxt-starter)** - Minimal Nuxt documentation site built on the duxt layer — clone it with `nuxi init -t github:kirchDev/duxt-starter`.
 - 🗺️ **[forgemap](https://github.com/TitusKirch/forgemap)** - CLI that manages a local repo layout grouped by git server, organization and repository name.
 - 🔻 **[envprism](https://github.com/TitusKirch/envprism)** - TUI-based env file manager — refract one set of variables into many environment views.
 - <img src="https://raw.githubusercontent.com/TitusKirch/glimpse/refs/heads/main/assets/logo_256x256.png" alt="" width="20" height="20" align="top" /> **[glimpse](https://github.com/TitusKirch/glimpse)** - A lightweight, git-native desktop Git client — the full branch graph, diffs, and everyday git, with first-class WSL support.
