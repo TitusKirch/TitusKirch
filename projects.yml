@@ -1,11 +1,9 @@
 min_stars: 5
 
 categories:
-  - id: packages
-    title: 'Packages'
+  - id: laravel
+    title: 'Laravel (PHP) Packages'
     items:
-      - repo: kirchDev/duxt
-        emoji: '📚'
       - repo: kirchDev/laravel-pbac
         emoji: '🛡️'
       - repo: kirchDev/laravel-device-sessions
@@ -14,8 +12,34 @@ categories:
         emoji: '🔔'
       - repo: kirchDev/pinia-colada-plugin-laravel-echo
         emoji: '📡'
-      - repo: kirchDev/vite-plugin-iconify-bundle
-        emoji: '⚡'
+
+  - id: laravel-go
+    title: 'Laravel Go Packages'
+    items:
+      - repo: kirchDev/laravel-go-pbac
+        emoji: '🛡️'
+      - repo: kirchDev/laravel-go-device-sessions
+        emoji: '📱'
+      - repo: kirchDev/laravel-go-notification-delivery
+        emoji: '🔔'
+
+  - id: laravel-rust
+    title: 'Laravel Rust Packages'
+    items:
+      - repo: kirchDev/laravel-rust-pbac
+        emoji: '🛡️'
+      - repo: kirchDev/laravel-rust-device-sessions
+        emoji: '📱'
+      - repo: kirchDev/laravel-rust-notification-delivery
+        emoji: '🔔'
+
+  - id: duxt
+    title: 'duxt'
+    items:
+      - repo: kirchDev/duxt
+        emoji: '📚'
+      - repo: kirchDev/duxt-starter
+        emoji: '📘'
 
   - id: tools
     title: 'Tools'
@@ -35,6 +59,8 @@ categories:
         emoji: '🥾'
       - repo: kirchDev/gitignore-sync
         emoji: '🙈'
+      - repo: kirchDev/vite-plugin-iconify-bundle
+        emoji: '⚡'
 
   - id: iac
     title: 'Infrastructure as Code'
