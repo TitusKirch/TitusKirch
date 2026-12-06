@@ -20,7 +20,7 @@ jobs:
     name: Sync Projects
     permissions:
       contents: read
-    uses: kirchDev/workflows/.github/workflows/_open-regenerated-pr.yml@4767c07534dcf886d6a387f29dc70a097b44c591 # v0.14.0
+    uses: kirchDev/workflows/.github/workflows/_open-regenerated-pr.yml@c32ca1bf9458d159f6ef3481eee7dde8186a22be # v0.19.3
     with:
       # The renderer queries the GitHub API once per project it lists, so it
       # needs a token — the body passes the caller's own.
