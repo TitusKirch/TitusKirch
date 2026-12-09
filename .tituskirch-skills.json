@@ -10,28 +10,17 @@
     }
   ],
   "commit": {
-    "language": "en",
-    "scopes": "auto"
+    "language": "en"
   },
   "pr": {
-    "base": "main",
-    "title": {
-      "convention": "conventional"
-    }
+    "base": "main"
   },
   "release": false,
   "mergeDeps": {
     "merge": "grouped"
   },
-  "pruneBranches": {
-    "age": 90,
-    "protect": []
-  },
   "issue": {
     "tracker": "linear",
-    "title": {
-      "convention": "plain"
-    },
     "labels": {
       "exclude": ["stack:*", "autorelease:*", "dependencies"]
     },
@@ -45,23 +34,9 @@
   "docs": false,
   "work": {
     "tracker": "linear",
-    "cap": 10,
-    "branch": "branch:main",
-    "parallel": false,
+    "parallel": true,
     "labels": {
-      "ready": "ai: ready",
-      "working": "ai: working",
-      "reviewRequested": "ai: review requested",
-      "reviewing": "ai: reviewing",
-      "changesRequested": "ai: changes requested",
-      "needsHuman": "ai: needs human",
-      "done": "ai: done",
-      "blocked": "ai: blocked",
-      "repo": "repo: TitusKirch/TitusKirch",
-      "needsTriage": "needs triage"
-    },
-    "review": {
-      "maxRounds": 3
+      "repo": "repo: TitusKirch/TitusKirch"
     },
     "priorityLabels": [
       "priority: urgent",
@@ -81,29 +56,12 @@
         "accepted": "Ready",
         "done": "Done"
       }
+    },
+    "refine": {
+      "append": true
     }
   },
-  "profiles": {
-    "parallel": {
-      "work": {
-        "parallel": true,
-        "concurrency": 4
-      }
-    },
-    "parallel-worktree": {
-      "work": {
-        "concurrency": 8,
-        "branch": "worktree",
-        "parallel": true
-      }
-    },
-    "parallel-worktree-queue": {
-      "work": {
-        "concurrency": 8,
-        "branch": "worktree",
-        "parallel": true,
-        "queueBranch": true
-      }
-    }
+  "maintainRepo": {
+    "schedule": true
   }
 }
