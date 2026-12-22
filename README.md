@@ -41,13 +41,13 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 ### duxt
 
 - 📚 **[duxt](https://github.com/kirchDev/duxt)** - duxt is a Nuxt layer: extend it and your docs/ folder becomes a site, with theme, search, API reference and llms.txt included. Point it at other repositories, or at tags of the same one, and each becomes a version.
-- 📘 **[duxt-starter](https://github.com/kirchDev/duxt-starter)** - Minimal Nuxt documentation site built on the duxt layer — clone it with `nuxi init -t github:kirchDev/duxt-starter`.
+- 📘 **[duxt-starter](https://github.com/kirchDev/duxt-starter)** - Moved to kirchDev/duxt (starters/default). Archived.
 
 ### Tools
 
 - 🧩 **[skills](https://github.com/TitusKirch/skills)** - Agent skills by Titus Kirch — installable via skills.sh in Claude Code, Codex, Cursor, OpenCode and friends.
 - 🏗️ **[scaffold](https://github.com/TitusKirch/scaffold)** - Language-agnostic baseline template for new kirchDev repositories.
-- 🗺️ **[forgemap](https://github.com/TitusKirch/forgemap)** - CLI that manages a local repo layout grouped by git server, organization and repository name.
+- 🗺️ **[forgemap](https://github.com/kirchDev/forgemap)** - CLI that manages a local repo layout grouped by git server, organization and repository name.
 - 🔻 **[envprism](https://github.com/TitusKirch/envprism)** - TUI-based env file manager — refract one set of variables into many environment views.
 - <img src="https://raw.githubusercontent.com/TitusKirch/glimpse/refs/heads/main/assets/logo_256x256.png" alt="" width="20" height="20" align="top" /> **[glimpse](https://github.com/TitusKirch/glimpse)** - A lightweight, git-native desktop Git client — the full branch graph, diffs, and everyday git, with first-class WSL support.
 - 🥾 **[hike-recap](https://github.com/TitusKirch/hike-recap)** - Turns a hiking holiday's GPX tracks into a single portrait recap reel.
@@ -72,7 +72,7 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 
 Early-stage things I am currently building — expect rough edges.
 
-- 🔶 **[amber](https://github.com/TitusKirch/amber)** - Git/GitHub backup tool: preserve repos with their full metadata (issues, PRs, releases, wikis).
+- 🔶 **[amberbackup](https://github.com/kirchDev/amberbackup)** - Git/GitHub backup tool: preserve repos with their full metadata (issues, PRs, releases, wikis).
 
 ### Paused Projects
 
@@ -101,7 +101,7 @@ Older work — kept online for reference, no longer maintained.
 - 🐘 **[dev.tkirch.wsc.graphql-php](https://github.com/tkirchDev/dev.tkirch.wsc.graphql-php)** - Provides the "graphql-php" library at the WSC.
 - 🎮 **[dev.tkirch.wsc.nitrapi-php](https://github.com/tkirchDev/dev.tkirch.wsc.nitrapi-php)** - Titus version of the PHP SDK for the Nitrapi RESTful API.
 - 🪪 **[dev.tkirch.wsc.php-jwt](https://github.com/tkirchDev/dev.tkirch.wsc.php-jwt)** - Provides the "PHP-JWT" library at the WSC.
-- ❓ **[dev.hanashi.wsc.faq](https://github.com/HanashiDev/dev.hanashi.wsc.faq)** (7 stars) - A simple and powerful FAQ for your WSC.
+- ❓ **[dev.hanashi.wsc.faq](https://github.com/HanashiDev/dev.hanashi.wsc.faq)** (6 stars) - A simple and powerful FAQ for your WSC.
 
 <!-- PROJECTS:END -->
 
