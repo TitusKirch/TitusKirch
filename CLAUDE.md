@@ -58,4 +58,4 @@ There is no test suite. The renderer's "test" is the CI smoke job: run `pnpm ren
 - **Commits**: Conventional Commits, enforced by commitlint via husky `commit-msg`; `pre-commit` runs lint-staged.
 - **Branching**: work targets `main`; the `dev` integration branch was dropped (`478d266`, PR #38) along with its `dev-pr.yml` workflow, and Dependabot targets `main`. `main` is protected by rules `pull_request`, `required_signatures`, `non_fast_forward`, `deletion`. The owner can bypass them (a direct push lands with a "Bypassed rule violations" notice), but default to a branch + PR unless told otherwise — and never bypass signing.
 - **pnpm settings live in `pnpm-workspace.yaml`**, not `.npmrc` (pnpm 10+ reads only auth/registry from `.npmrc`). Notably `minimumReleaseAge: 4320` (3 days) — mirrored by the Dependabot `cooldown` — and `preferFrozenLockfile`.
-- The TitusKirch skills use their defaults. Use `update-tituskirch-skills` to reconcile `.tituskirch-skills.json`.
+- The TitusKirch skills use their defaults. Use `update-tituskirch-skills` to add repository preferences if needed.
