@@ -35,6 +35,8 @@ There is no test suite. The renderer's "test" is the CI smoke job: run `pnpm ren
 
 ## How the render pipeline works
 
+**Never suggest or list forks, projects owned by `tkirchDev`, or projects whose owner ends in `-archive`.** Match owners case-insensitively and check the destination after a transfer. GitHub’s `archived` flag alone does not exclude a project.
+
 1. `projects.yml` declares `min_stars` and ordered `categories`, each with `items` of `{ repo: owner/name, emoji, logo?, }`. Category-level `intro` text is rendered under the heading.
 2. `scripts/render-readme.mjs` fetches `https://api.github.com/repos/<slug>` for **every** item in parallel and takes the repo **name, URL, description and star count from GitHub** — never from the YAML. The YAML only decides _which_ repos appear, in what order, under which heading, and with which icon.
 3. It **fails hard** (exit 1) if any listed repo has an empty GitHub description, printing the `gh repo edit … --description` fix. Descriptions live on GitHub; the fix is to set them there, not in this repo.

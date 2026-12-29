@@ -17,6 +17,14 @@ const MARK_END = '<!-- PROJECTS:END -->';
 const cfg = load(readFileSync(resolve(ROOT, 'projects.yml'), 'utf8'));
 const minStars = cfg.min_stars ?? 0;
 
+function assertProjectAllowed(fullName, fork = false) {
+  const owner = fullName.split('/')[0].toLowerCase();
+  if (owner === 'tkirchdev' || owner.endsWith('-archive')) {
+    throw new Error(`${fullName}: projects from this owner are excluded`);
+  }
+  if (fork) throw new Error(`${fullName}: forks are excluded`);
+}
+
 async function fetchRepo(slug) {
   const res = await fetch(`https://api.github.com/repos/${slug}`, {
     headers: {
@@ -30,12 +38,17 @@ async function fetchRepo(slug) {
       `GitHub API ${res.status} for ${slug}: ${await res.text()}`
     );
   }
-  return res.json();
+  const repo = await res.json();
+  // GitHub follows transfers, so the current owner can differ from projects.yml.
+  assertProjectAllowed(repo.full_name, repo.fork);
+  return repo;
 }
 
 const allItems = cfg.categories.flatMap((c) =>
   c.items.map((i) => ({ ...i, category: c.id }))
 );
+
+for (const { repo } of allItems) assertProjectAllowed(repo);
 
 const fetched = await Promise.all(
   allItems.map(async (i) => ({ item: i, data: await fetchRepo(i.repo) }))
