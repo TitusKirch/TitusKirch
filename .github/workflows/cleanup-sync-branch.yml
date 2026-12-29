@@ -14,4 +14,4 @@ jobs:
     name: Cleanup Sync Branch
     permissions:
       contents: write
-    uses: kirchDev/workflows/.github/workflows/_cleanup-sync-branch.yml@4767c07534dcf886d6a387f29dc70a097b44c591 # v0.14.0
+    uses: kirchDev/workflows/.github/workflows/_cleanup-sync-branch.yml@ac1150c23ab228030b3e7c698112fafcf81c5b3d # v0.24.0
