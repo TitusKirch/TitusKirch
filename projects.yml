@@ -10,6 +10,8 @@ categories:
         emoji: '📱'
       - repo: kirchDev/laravel-notification-delivery
         emoji: '🔔'
+      - repo: kirchDev/laravel-lexware-office
+        emoji: '🧾'
       - repo: kirchDev/pinia-colada-plugin-laravel-echo
         emoji: '📡'
 
@@ -22,6 +24,8 @@ categories:
         emoji: '📱'
       - repo: kirchDev/laravel-go-notification-delivery
         emoji: '🔔'
+      - repo: kirchDev/laravel-go-lexware-office
+        emoji: '🧾'
 
   - id: laravel-rust
     title: 'Laravel Rust Packages'
@@ -32,6 +36,8 @@ categories:
         emoji: '📱'
       - repo: kirchDev/laravel-rust-notification-delivery
         emoji: '🔔'
+      - repo: kirchDev/laravel-rust-lexware-office
+        emoji: '🧾'
 
   - id: duxt
     title: 'duxt'
@@ -57,8 +63,16 @@ categories:
         logo: 'https://raw.githubusercontent.com/TitusKirch/glimpse/refs/heads/main/assets/logo_256x256.png'
       - repo: TitusKirch/hike-recap
         emoji: '🥾'
+      - repo: TitusKirch/herdr-steeple
+        emoji: '⛪'
+      - repo: TitusKirch/dotfiles
+        emoji: '🏠'
+      - repo: kirchDev/bumpthis
+        emoji: '🚀'
       - repo: kirchDev/gitignore-sync
         emoji: '🙈'
+      - repo: kirchDev/homebrew-tap
+        emoji: '🍺'
       - repo: kirchDev/vite-plugin-iconify-bundle
         emoji: '⚡'
 
@@ -92,6 +106,8 @@ categories:
     items:
       - repo: TitusKirch/amber
         emoji: '🔶'
+      - repo: kirchDev/zunder
+        emoji: '🧰'
 
   - id: paused
     title: 'Paused Projects'
@@ -104,39 +120,5 @@ categories:
     title: 'Legacy Projects'
     intro: 'Older work — kept online for reference, no longer maintained.'
     items:
-      - repo: TitusKirch-archive/saas-template
-        emoji: '🚀'
-      - repo: TitusKirch-archive/CIV7ModMerger
-        emoji: '🎮'
-      - repo: TitusKirch-archive/LethalCompanyModMerger
-        emoji: '👻'
-      - repo: TitusKirch-archive/bullet-journal-calculator
-        emoji: '📓'
-      - repo: TitusKirch-archive/turbo-template
-        emoji: '🧱'
-      - repo: TitusKirch-archive/tailwind-post-scss-template
-        emoji: '🎨'
-      - repo: TitusKirch-archive/example-nuxt3-formkit-app
-        emoji: '📋'
-      - repo: TitusKirch-archive/pageinfotype
-        emoji: '📄'
-      - repo: TitusKirch-archive/Example-TypeScript-Apollo-Server
-        emoji: '🧪'
-      - repo: TitusKirch-archive/webBackup
-        emoji: '💾'
-      - repo: TitusKirch-archive/common-passwords
-        emoji: '🔑'
-      - repo: TitusKirch-archive/fsr5-fhaachen-portals
-        emoji: '🎓'
-      - repo: TitusKirch-archive/fsr5-fhaachen-strichlistensystem
-        emoji: '📊'
-      - repo: tkirchDev/dev.tkirch.wsc.graphql
-        emoji: '🔗'
-      - repo: tkirchDev/dev.tkirch.wsc.graphql-php
-        emoji: '🐘'
-      - repo: tkirchDev/dev.tkirch.wsc.nitrapi-php
-        emoji: '🎮'
-      - repo: tkirchDev/dev.tkirch.wsc.php-jwt
-        emoji: '🪪'
       - repo: HanashiDev/dev.hanashi.wsc.faq
         emoji: '❓'

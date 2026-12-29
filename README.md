@@ -24,6 +24,7 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 - 🛡️ **[laravel-pbac](https://github.com/kirchDev/laravel-pbac)** - Policy-based access control for Laravel: roles, permissions, organisation-scoped authorization, Gate integration, and a decision cache.
 - 📱 **[laravel-device-sessions](https://github.com/kirchDev/laravel-device-sessions)** - Device-bound login sessions for Laravel: per-device remember-me tokens, a "where am I signed in" device list, and revoke/rename — privacy-respecting and Fortify-agnostic.
 - 🔔 **[laravel-notification-delivery](https://github.com/kirchDev/laravel-notification-delivery)** - The layer Laravel's notifications leave out: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before via() runs.
+- 🧾 **[laravel-lexware-office](https://github.com/kirchDev/laravel-lexware-office)** - Lexware Office (formerly lexoffice) API client for Laravel: typed resources, rate limiting, retries, and verified webhooks.
 - 📡 **[pinia-colada-plugin-laravel-echo](https://github.com/kirchDev/pinia-colada-plugin-laravel-echo)** - Pinia Colada plugin that keeps a query's cache current from Laravel Echo events — and invalidates it when the websocket drops and comes back.
 
 ### Laravel Go Packages
@@ -31,12 +32,14 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 - 🛡️ **[laravel-go-pbac](https://github.com/kirchDev/laravel-go-pbac)** - Policy-based access control for Laravel Go: roles, permissions, organisation-scoped authorization and decision traces.
 - 📱 **[laravel-go-device-sessions](https://github.com/kirchDev/laravel-go-device-sessions)** - Device-bound login sessions for Laravel Go: per-device remember-me tokens, a "where am I signed in" device list, and revoke/rename.
 - 🔔 **[laravel-go-notification-delivery](https://github.com/kirchDev/laravel-go-notification-delivery)** - Notification delivery for Laravel Go: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before any channel runs.
+- 🧾 **[laravel-go-lexware-office](https://github.com/kirchDev/laravel-go-lexware-office)** - Lexware Office (formerly lexoffice) API client for Laravel for Go: typed resources, rate limiting, retries, and verified webhooks.
 
 ### Laravel Rust Packages
 
 - 🛡️ **[laravel-rust-pbac](https://github.com/kirchDev/laravel-rust-pbac)** - Policy-based access control for laravel-rust: roles, permissions, organisation-scoped authorization and decision traces.
 - 📱 **[laravel-rust-device-sessions](https://github.com/kirchDev/laravel-rust-device-sessions)** - Device-bound login sessions for laravel-rust: per-device remember-me tokens, a "where am I signed in" device list, and revoke/rename.
 - 🔔 **[laravel-rust-notification-delivery](https://github.com/kirchDev/laravel-rust-notification-delivery)** - Notification delivery for laravel-rust: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before any channel runs.
+- 🧾 **[laravel-rust-lexware-office](https://github.com/kirchDev/laravel-rust-lexware-office)** - Lexware Office (formerly lexoffice) API client for Laravel for Rust: typed resources, rate limiting, retries, and verified webhooks.
 
 ### duxt
 
@@ -51,7 +54,11 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 - 🔻 **[envprism](https://github.com/TitusKirch/envprism)** - TUI-based env file manager — refract one set of variables into many environment views.
 - <img src="https://raw.githubusercontent.com/TitusKirch/glimpse/refs/heads/main/assets/logo_256x256.png" alt="" width="20" height="20" align="top" /> **[glimpse](https://github.com/TitusKirch/glimpse)** - A lightweight, git-native desktop Git client — the full branch graph, diffs, and everyday git, with first-class WSL support.
 - 🥾 **[hike-recap](https://github.com/TitusKirch/hike-recap)** - Turns a hiking holiday's GPX tracks into a single portrait recap reel.
+- ⛪ **[herdr-steeple](https://github.com/TitusKirch/herdr-steeple)** - Steeple: a layout for the Herdr desktop app that keeps coding agents and machines in view.
+- 🏠 **[dotfiles](https://github.com/TitusKirch/dotfiles)** - Shell, prompt and CLI tools for my workstations and servers, managed with chezmoi.
+- 🚀 **[bumpthis](https://github.com/kirchDev/bumpthis)** - Release automation that explains itself: versions, changelogs, release PRs, tags and releases from Conventional Commits, for people via CLI and for agents via MCP.
 - 🙈 **[gitignore-sync](https://github.com/kirchDev/gitignore-sync)** - CLI that keeps a repo's .gitignore maintained — curated blocks inside a managed region, re-rendered idempotently, nothing outside it touched.
+- 🍺 **[homebrew-tap](https://github.com/kirchDev/homebrew-tap)** - Homebrew tap for kirchDev command-line tools.
 - ⚡ **[vite-plugin-iconify-bundle](https://github.com/kirchDev/vite-plugin-iconify-bundle)** - Vite plugin that bundles only the Iconify icons your source actually uses — no runtime API calls, no whole collections.
 
 ### Infrastructure as Code
@@ -73,6 +80,7 @@ Independent developer running [_IT-Dienstleistungen Titus Kirch_](https://kirch.
 Early-stage things I am currently building — expect rough edges.
 
 - 🔶 **[amberbackup](https://github.com/kirchDev/amberbackup)** - Git/GitHub backup tool: preserve repos with their full metadata (issues, PRs, releases, wikis).
+- 🧰 **[zunder](https://github.com/kirchDev/zunder)** - Rust framework for building kirchDev command-line tools: CLI, output, config, MCP, self-update and packaging in one place.
 
 ### Paused Projects
 
@@ -84,23 +92,6 @@ Active work is paused, but the project isn't abandoned — I plan to pick it bac
 
 Older work — kept online for reference, no longer maintained.
 
-- 🚀 **[saas-template](https://github.com/TitusKirch-archive/saas-template)** (6 stars) - The saas-template is a template for building SaaS applications. It combines the capabilities of Laravel and Nuxt in a unified repository and accelerates the development of web applications. Seamlessly integrates the back-end reliability of Laravel with the front-end agility of Nuxt. Ideal for rapid prototyping and deployment.
-- 🎮 **[CIV7ModMerger](https://github.com/TitusKirch-archive/CIV7ModMerger)** - Merge a list of mods for Sid Meier's Civilization VII
-- 👻 **[LethalCompanyModMerger](https://github.com/TitusKirch-archive/LethalCompanyModMerger)** - Merge a list of mods for Lethal Company
-- 📓 **[bullet-journal-calculator](https://github.com/TitusKirch-archive/bullet-journal-calculator)** - small Vue tool I built for myself
-- 🧱 **[turbo-template](https://github.com/TitusKirch-archive/turbo-template)** - A repository template for my Turborepo repositories.
-- 🎨 **[tailwind-post-scss-template](https://github.com/TitusKirch-archive/tailwind-post-scss-template)** - A basic tailwindcss + PostCSS + node-sass template.
-- 📋 **[example-nuxt3-formkit-app](https://github.com/TitusKirch-archive/example-nuxt3-formkit-app)** - An example of a nuxt 3 and formkit application.
-- 📄 **[pageinfotype](https://github.com/TitusKirch-archive/pageinfotype)** - A PageInfoType according to relay for apollo server.
-- 🧪 **[Example-TypeScript-Apollo-Server](https://github.com/TitusKirch-archive/Example-TypeScript-Apollo-Server)** - A simple example project for Apollo Server in Typescript including ESlinkt and VSC-Config.
-- 💾 **[webBackup](https://github.com/TitusKirch-archive/webBackup)** - webBackup should become a feature-rich, automated and customizable backup script for web applications.
-- 🔑 **[common-passwords](https://github.com/TitusKirch-archive/common-passwords)** - A list of common passwords that should not be accepted.
-- 🎓 **[fsr5-fhaachen-portals](https://github.com/TitusKirch-archive/fsr5-fhaachen-portals)** - Group allocation tool for the first week of the Department of Electrical Engineering and Information Technology at the FH Aachen - University of Applied Sciences.
-- 📊 **[fsr5-fhaachen-strichlistensystem](https://github.com/TitusKirch-archive/fsr5-fhaachen-strichlistensystem)** - Tally system for the first week of the Department of Electrical Engineering and Information Technology at FH Aachen - University of Applied Sciences.
-- 🔗 **[dev.tkirch.wsc.graphql](https://github.com/tkirchDev/dev.tkirch.wsc.graphql)** - Provides an extensible GraphQL schema and API for your WSC page.
-- 🐘 **[dev.tkirch.wsc.graphql-php](https://github.com/tkirchDev/dev.tkirch.wsc.graphql-php)** - Provides the "graphql-php" library at the WSC.
-- 🎮 **[dev.tkirch.wsc.nitrapi-php](https://github.com/tkirchDev/dev.tkirch.wsc.nitrapi-php)** - Titus version of the PHP SDK for the Nitrapi RESTful API.
-- 🪪 **[dev.tkirch.wsc.php-jwt](https://github.com/tkirchDev/dev.tkirch.wsc.php-jwt)** - Provides the "PHP-JWT" library at the WSC.
 - ❓ **[dev.hanashi.wsc.faq](https://github.com/HanashiDev/dev.hanashi.wsc.faq)** (6 stars) - A simple and powerful FAQ for your WSC.
 
 <!-- PROJECTS:END -->
